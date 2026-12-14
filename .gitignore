@@ -1,0 +1,37 @@
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Tests et caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# MLflow : tracking local et base de données
+mlruns/
+mlartifacts/
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Variables d'environnement et secrets
+.env
+.env.*
+
+# Logs
+*.log
